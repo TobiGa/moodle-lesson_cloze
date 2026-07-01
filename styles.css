@@ -1,11 +1,48 @@
-/* Inline gap controls for the cloze lesson pagetype. */
-.lessonpagetype-cloze .felement input[type="text"],
-.lessonpagetype-cloze .felement select {
+/* Compact, inline gap controls for the cloze lesson pagetype. */
+.path-mod-lesson input[name^="cloze["],
+.path-mod-lesson select[name^="cloze["] {
     display: inline-block;
     width: auto;
-    margin: 0 0.25rem;
+    min-width: 0;
+    height: auto;
+    margin: 0 0.15rem;
+    padding: 0.1rem 0.35rem;
+    font-size: 0.9em;
+    line-height: 1.4;
     vertical-align: baseline;
 }
-.lessonpagetype-cloze .fitem {
-    margin-bottom: 0.75rem;
+.path-mod-lesson input[name^="cloze["]:focus,
+.path-mod-lesson select[name^="cloze["]:focus {
+    position: relative;
+    z-index: 1;
+}
+
+/* Flatten the moodleform group wrappers so the gapped sentence flows as inline text. */
+.path-mod-lesson [data-groupname="clozegroup"] .felement {
+    display: block;
+    overflow: visible;
+    line-height: 2.4;
+}
+.path-mod-lesson [data-groupname="clozegroup"] .felement > div,
+.path-mod-lesson [data-groupname="clozegroup"] .felement .d-flex,
+.path-mod-lesson [data-groupname="clozegroup"] .fitem,
+.path-mod-lesson [data-groupname="clozegroup"] [data-fieldtype="text"] {
+    display: inline;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow: visible;
+}
+
+/* The group has an empty label column; use the full width for the sentence. */
+.path-mod-lesson [data-groupname="clozegroup"] > .col-md-3 {
+    display: none;
+}
+.path-mod-lesson [data-groupname="clozegroup"] > .col-md-9 {
+    flex: 0 0 100%;
+    max-width: 100%;
+}
+
+.path-mod-lesson .lessonpagetype-cloze-marker {
+    display: none;
 }

@@ -491,7 +491,7 @@ class lesson_display_answer_form_cloze extends moodleform {
                 }
                 $group[] = $mform->createElement('select', $elementname, '', $options);
             } else {
-                $group[] = $mform->createElement('text', $elementname, '', ['size' => 12]);
+                $group[] = $mform->createElement('text', $elementname, '', ['size' => 8]);
             }
             $mform->setType($elementname, PARAM_TEXT);
         }
