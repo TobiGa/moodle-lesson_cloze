@@ -1,0 +1,11 @@
+/* Inline gap controls for the cloze lesson pagetype. */
+.lessonpagetype-cloze .felement input[type="text"],
+.lessonpagetype-cloze .felement select {
+    display: inline-block;
+    width: auto;
+    margin: 0 0.25rem;
+    vertical-align: baseline;
+}
+.lessonpagetype-cloze .fitem {
+    margin-bottom: 0.75rem;
+}
